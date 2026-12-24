@@ -47,6 +47,7 @@
 
 ## 三、数据文件与可视化
 
+- [`CLI_SUPPORT.md`](CLI_SUPPORT.md)：**主流平台 CLI / AI 自动发动态支持度调研与一键同步方案**（含本机已装 CLI 盘点）
 - [`data/platforms_dau.json`](data/platforms_dau.json)：结构化 JSON 数据集
 - [`data/platforms_dau.csv`](data/platforms_dau.csv)：CSV 表格（方便 Excel / Python / BI 分析）
 - [`report.html`](report.html)：离线可打开的可视化横向柱状图报告（无外部依赖）
