@@ -9,10 +9,9 @@
 | --- | --- | --- | --- |
 | `tg` (`tg-cn`, `tg-uk`, `tg-upload-guard`) | `~/.local/bin` (`uv`: `kabi-tg-cli`) | **Telegram** | 已安装，可直接调用 |
 | `twitter` / `x` / `x-sync-ego` / `twscrape` | `~/.local/bin` (`uv`: `twitter-cli`, `twscrape`) | **X (Twitter)** | 已安装，可直接调用 |
+| `bit` (`qwerprog/bili-tools` v1.0.4) | `~/.local/bin/bit` (Rust) | **Bilibili 全能 CLI** | 已安装（支持 `--json`、`live`/`video`/`feed`/`user`/`fav`/`later`/`history`；暂无发布新动态子命令） |
 | `lyblive` | `~/.local/bin/lyblive` | **Bilibili 直播** | 已安装（标题、弹幕、状态） |
 | `yt-dlp` | `~/.local/bin/yt-dlp` | **YouTube / B站 / TikTok 等** | 已安装（下载/元信息，非发布） |
-
-> 注：本机 `~/.local/bin` 与 `uv tools` 中未检测到 `bilibili-toys`（若安装在其他虚拟环境或目录，可补路径接入）。
 
 ---
 
@@ -23,7 +22,7 @@
 | **Telegram** | ★★★★★ | `tg` 已装 | [`humanwhocodes/crosspost`](https://github.com/humanwhocodes/crosspost) / Bot API | 官方 Bot API 与 MTProto 极其友好，几乎零风控 |
 | **Discord** | ★★★★★ | 未装 | Webhook / [`humanwhocodes/crosspost`](https://github.com/humanwhocodes/crosspost) | 一条 `curl` Webhook 即可发图文动态，零风控 |
 | **X (Twitter)** | ★★★★☆ | `twitter`, `x`, `twscrape` 已装 | `twitter-cli` / [`humanwhocodes/crosspost`](https://github.com/humanwhocodes/crosspost) | 官方 API 付费限额；Cookie/CLI 方式注意频率限制 |
-| **Bilibili（B站）** | ★★★★☆ | `lyblive`（直播） | [`biliup/biliup`](https://github.com/biliup/biliup) / [`jackwener/bilibili-cli`](https://github.com/jackwener/bilibili-cli) / `social-auto-upload` | 视频投稿 `biliup` 最成熟；动态发布建议走 Cookie/Playwright |
+| **Bilibili（B站）** | ★★★★☆ | `bit` v1.0.4 (`bili-tools`)、`lyblive` | [`qwerprog/bili-tools`](https://github.com/qwerprog/bili-tools) / [`biliup/biliup`](https://github.com/biliup/biliup) / [`dreammis/social-auto-upload`](https://github.com/dreammis/social-auto-upload) | `bit` 适合 AI/脚本读写直播、视频与动态时间线（支持 `--json`）；视频投稿用 `biliup`，发布动态建议用 `social-auto-upload` |
 | **YouTube** | ★★★★☆ | `yt-dlp`（仅下载） | YouTube Data API v3 / `social-auto-upload` | 视频上传 API 成熟（有配额）；社区帖子开放度有限 |
 | **LinkedIn** | ★★★★☆ | 未装 | [`humanwhocodes/crosspost`](https://github.com/humanwhocodes/crosspost) / [`profullstack/social-poster`](https://github.com/profullstack/social-poster) | 官方 OAuth 发帖接口较规范 |
 | **Reddit** | ★★★★☆ | 未装 | 官方 API (OAuth) / [`profullstack/social-poster`](https://github.com/profullstack/social-poster) | API 规范，但需注意版规与账号 Karma 门槛 |
