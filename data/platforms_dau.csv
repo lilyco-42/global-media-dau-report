@@ -1,0 +1,19 @@
+rank,name,company,dau_label,dau_midpoint_millions,mau_label,data_type,notes
+,Meta Family (Consolidated DAP),Meta,3.56B - 3.64B,3600,,official_dap,去重合并 Family of Apps（Facebook/WhatsApp/Instagram/Messenger）
+1,WhatsApp,Meta,2.0B - 2.3B,2150,3.3B+,official_milestone_and_estimate,官方确认超 20 亿日活
+2,Facebook,Meta,~2.1B,2100,~3.07B,third_party_estimate,Meta 已转为合并披露 DAP
+3,Instagram,Meta,~2.0B,2000,~3.0B,official_earnings_comment,管理层电话会口径提及 20 亿日活
+4,YouTube,Alphabet,~1.2B,1200,2.5B - 2.7B,third_party_estimate,官方主报月活及日观看超 10 亿小时
+5,TikTok,ByteDance,1.1B - 1.2B,1150,1.9B - 2.0B,third_party_estimate,不含中国大陆抖音
+6,WeChat / Weixin,Tencent,931M - 940M,935.5,1.43B - 1.449B,industry_tracker_and_official_mau,DAU 为国内追踪口径
+7,Douyin,ByteDance,697M - 714M,705.5,1.0B+,industry_tracker,QuestMobile 等国内追踪
+8,Telegram,Telegram,~500M,500,~1.0B,third_party_estimate,官方 MAU 破 10 亿
+9,Snapchat,Snap,493M - 495M,494,971M - 977M,official_earnings,官方财报口径
+10,Kuaishou,Kuaishou,410M - 417M,413.5,797M - 819M,official_earnings,官方财报口径
+11,Xiaohongshu (RedNote),Xiaohongshu,~170M,170,~400M,industry_tracker,国内追踪数据
+12,X (Twitter),X Corp.,130M - 150M,140,550M - 560M,third_party_estimate,官方不再常规公开 DAU
+13,LinkedIn,Microsoft,130M - 135M,132.5,430M - 600M,third_party_estimate,官方主报累计注册会员 >13 亿
+14,Reddit,Reddit,130.3M,130.3,515.2M (WAUq),official_dauq,含未登录搜索访客
+15,Bilibili,Bilibili,~123.5M,123.5,~394M,official_earnings,日均使用时长 >120 分钟
+16,Discord,Discord,90M+,90,200M+,third_party_estimate,累计注册约 6.9 亿
+,Pinterest,Pinterest,N/A,,661M,mau_only,官方未公开披露 DAU

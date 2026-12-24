@@ -1,0 +1,20 @@
+[
+  {"rank": null, "name": "Meta Family (Consolidated DAP)", "company": "Meta", "dau_label": "3.56B - 3.64B", "dau_midpoint_millions": 3600, "mau_label": null, "data_type": "official_dap", "notes": "去重合并 Family of Apps（Facebook, WhatsApp, Instagram, Messenger）"},
+  {"rank": 1, "name": "WhatsApp", "company": "Meta", "dau_label": "2.0B - 2.3B", "dau_midpoint_millions": 2150, "mau_label": "3.3B+", "data_type": "official_milestone_and_estimate", "notes": "官方确认超 20 亿日活，DAU/MAU 留存率极高"},
+  {"rank": 2, "name": "Facebook", "company": "Meta", "dau_label": "~2.1B", "dau_midpoint_millions": 2100, "mau_label": "~3.07B", "data_type": "third_party_estimate", "notes": "Meta 已转为合并披露 DAP，单体 DAU 来自行业追踪"},
+  {"rank": 3, "name": "Instagram", "company": "Meta", "dau_label": "~2.0B", "dau_midpoint_millions": 2000, "mau_label": "~3.0B", "data_type": "official_earnings_comment", "notes": "管理层财报电话会口径提及达到 20 亿日活"},
+  {"rank": 4, "name": "YouTube", "company": "Alphabet", "dau_label": "~1.2B", "dau_midpoint_millions": 1200, "mau_label": "2.5B - 2.7B", "data_type": "third_party_estimate", "notes": "官方主报月活及每日观看时长超 10 亿小时"},
+  {"rank": 5, "name": "TikTok", "company": "ByteDance", "dau_label": "1.1B - 1.2B", "dau_midpoint_millions": 1150, "mau_label": "1.9B - 2.0B", "data_type": "third_party_estimate", "notes": "不含中国大陆抖音"},
+  {"rank": 6, "name": "WeChat / Weixin", "company": "Tencent", "dau_label": "931M - 940M", "dau_midpoint_millions": 935.5, "mau_label": "1.43B - 1.449B", "data_type": "industry_tracker_and_official_mau", "notes": "DAU 主要参考中国大陆追踪，MAU 为腾讯全球合并口径"},
+  {"rank": 7, "name": "Douyin", "company": "ByteDance", "dau_label": "697M - 714M", "dau_midpoint_millions": 705.5, "mau_label": "1.0B+", "data_type": "industry_tracker", "notes": "QuestMobile 等国内追踪，仅限中国大陆市场"},
+  {"rank": 8, "name": "Telegram", "company": "Telegram", "dau_label": "~500M", "dau_midpoint_millions": 500, "mau_label": "~1.0B", "data_type": "third_party_estimate", "notes": "官方已宣布 MAU 突破 10 亿"},
+  {"rank": 9, "name": "Snapchat", "company": "Snap", "dau_label": "493M - 495M", "dau_midpoint_millions": 494, "mau_label": "971M - 977M", "data_type": "official_earnings", "notes": "Snap 官方财报口径"},
+  {"rank": 10, "name": "Kuaishou", "company": "Kuaishou", "dau_label": "410M - 417M", "dau_midpoint_millions": 413.5, "mau_label": "797M - 819M", "data_type": "official_earnings", "notes": "快手官方财报口径"},
+  {"rank": 11, "name": "Xiaohongshu (RedNote)", "company": "Xiaohongshu", "dau_label": "~170M", "dau_midpoint_millions": 170, "mau_label": "~400M", "data_type": "industry_tracker", "notes": "国内生活搜索与 UGC 社区追踪数据"},
+  {"rank": 12, "name": "X (Twitter)", "company": "X Corp.", "dau_label": "130M - 150M", "dau_midpoint_millions": 140, "mau_label": "550M - 560M", "data_type": "third_party_estimate", "notes": "官方已不再常规公开 DAU"},
+  {"rank": 13, "name": "LinkedIn", "company": "Microsoft", "dau_label": "130M - 135M", "dau_midpoint_millions": 132.5, "mau_label": "430M - 600M", "data_type": "third_party_estimate", "notes": "官方主报累计注册会员超 13 亿"},
+  {"rank": 14, "name": "Reddit", "company": "Reddit", "dau_label": "130.3M", "dau_midpoint_millions": 130.3, "mau_label": "515.2M (WAUq)", "data_type": "official_dauq", "notes": "官方 DAUq，含未登录搜索访客"},
+  {"rank": 15, "name": "Bilibili", "company": "Bilibili", "dau_label": "~123.5M", "dau_midpoint_millions": 123.5, "mau_label": "~394M", "data_type": "official_earnings", "notes": "日均使用时长超 120 分钟"},
+  {"rank": 16, "name": "Discord", "company": "Discord", "dau_label": "90M+", "dau_midpoint_millions": 90, "mau_label": "200M+", "data_type": "third_party_estimate", "notes": "累计注册账户约 6.9 亿"},
+  {"rank": null, "name": "Pinterest", "company": "Pinterest", "dau_label": "N/A", "dau_midpoint_millions": null, "mau_label": "661M", "data_type": "mau_only", "notes": "官方未公开披露 DAU，仅披露 MAU"}
+]
